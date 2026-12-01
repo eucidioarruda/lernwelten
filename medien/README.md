@@ -19,3 +19,7 @@ O formulário oculto envia os dados ao Apps Script. A página só confirma o rec
 `lehrkraft.html` oferece a planilha privada, exportação CSV das escolhas e backup local com os desenhos. Cada trabalho pode ser exportado como HTML com imagens, pronto para abrir ou imprimir. Dados locais podem ser removidos pelo navegador, modo privado ou falta de espaço. Cópias locais não sincronizam para outros dispositivos por conta própria.
 
 Na primeira história a pergunta ao personagem fictício não recolhe o nome real do aluno. O nome inicial serve apenas à identificação de sua produção; pode ser substituído por um código combinado. O consentimento para fotos deve ser discutido: aceitar a foto depois não substitui perguntar antes, e publicar ou compartilhar é uma decisão adicional.
+
+## Ablauf auf dem iPad
+
+Jede Geschichte startet automatisch. Nach Geschichte und Mehrfachauswahl öffnet „Jetzt malen“ eine eigene große Zeichenansicht. Die Papierform wird beim ersten Öffnen an den verfügbaren Platz angepasst und mit dem Bild gespeichert. Beim Drehen bleibt das Seitenverhältnis der Zeichnung erhalten. Stift und Radierer haben jeweils drei bildlich dargestellte Größen. Zurück zur Geschichte und erneutes Öffnen erhalten Antworten und Zeichnung.

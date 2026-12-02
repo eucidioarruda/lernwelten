@@ -2,7 +2,7 @@
 
 Atividade em alemão para Klasse 2, Montessorischule Stadt Kleve, Herr Arruda.
 
-Três histórias com três quadros ilustrados por história, reprodução e pausa. Escolhas múltiplas sem nota automática, área de desenho com 40 cores, três espessuras, borracha, desfazer e confirmação para limpar. Funciona com Pointer Events para mouse, dedo e caneta. Respostas e traços são guardados no IndexedDB e com cópia de recuperação local; há salvamento após alterações, botão manual e intervalo de 20 segundos. Retome pelo botão Weitermachen no mesmo navegador.
+Três histórias com três quadros ilustrados por história, reprodução e pausa. Escolhas múltiplas sem nota automática, área de desenho com 40 cores, três espessuras, borracha, desfazer e confirmação para limpar. Funciona com Pointer Events para mouse, dedo e caneta. Respostas e traços são guardados no IndexedDB e com cópia de recuperação local; há salvamento após alterações, salvamento ao avançar e intervalo de 20 segundos. Retome pelo botão Weitermachen no mesmo navegador.
 
 ## Publicação
 
@@ -23,3 +23,9 @@ Na primeira história a pergunta ao personagem fictício não recolhe o nome rea
 ## Ablauf auf dem iPad
 
 Jede Geschichte startet automatisch. Nach Geschichte und Mehrfachauswahl öffnet „Jetzt malen“ eine eigene große Zeichenansicht. Die Papierform wird beim ersten Öffnen an den verfügbaren Platz angepasst und mit dem Bild gespeichert. Beim Drehen bleibt das Seitenverhältnis der Zeichnung erhalten. Stift und Radierer haben jeweils drei bildlich dargestellte Größen. Zurück zur Geschichte und erneutes Öffnen erhalten Antworten und Zeichnung.
+
+Ao avançar (Jetzt malen, Weiter e Fertig), a atividade salva automaticamente; o botão Speichern foi removido. Ao terminar, aparecem somente a mensagem de incentivo e Noch einmal antworten, que abre uma nova tentativa com o mesmo primeiro nome e preserva a tentativa anterior.
+
+Conexão de recebimento configurada e verificada em 02/12/2026 com duas respostas e um desenho de demonstração. Trabalhos anteriores permanecem no navegador em que foram criados; na área da Lehrkraft, o botão Gespeicherte Arbeiten an Tabelle senden envia as cópias locais para a planilha privada. A página final exibe apenas a mensagem solicitada em alemão e o botão Noch einmal antworten.
+
+Ferramentas de desenho: balde com ícone para preencher áreas fechadas, borracha por trecho com três tamanhos e borracha de elemento para remover um traço contínuo ou um preenchimento inteiro. Desfazer restaura também os elementos removidos. Os preenchimentos são armazenados como faixas de pixels na resolução lógica da folha, mantendo a aparência ao reabrir, exportar e enviar. Os rótulos Bild 1/Bild 2/Bild 3 foram retirados da interface.
